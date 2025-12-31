@@ -1,0 +1,21 @@
+{
+  "name": "speech-emotion-realtime-app-ts",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "start:prod": "node dist/index.js"
+  },
+  "dependencies": {
+    "@google-cloud/speech": "^6.0.0",
+    "axios": "^1.6.0",
+    "mic": "^2.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
